@@ -6,7 +6,7 @@ Markun harjoitukset löytyvät ItsLearning-sivustolta.
 
 Sovelluskehitystä tehdään **ArduinoIDE**:n avulla. Kehitysympäristön voi ladata [Arduinon kotisivulta](https://www.arduino.cc/en/software/).
 
-[Getting Started with Arduino IDE 2](https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2/?_gl=1*10uj7j0*_ga*OTQ5NzEyMTAwLjE3MjM3OTMwMjE.*_ga_NEXN8H46L5*MTcyMzc5MzAyMC4xLjEuMTcyMzc5MzE5MC4wLjAuOTYyMDE3ODA0*_fplc*NndJQzBQSFIzZldCNDNhRHdSbXIlMkZ1Qkw1YVZ0U1lRRFVVUHB0RWVHRXlLc2VYWGVqQVlJOCUyRnF1bzRnJTJGRjdJMlQ2RkJRZ29tJTJGeGc4cklzOEFvSDJmYjRHNXlSJTJCUHpRemx5V0t1QndjZGM2aXZSVjUyQU1NdzllSCUyQmw5MldRJTNEJTNE*_gcl_au*MTc1NTU1NTIxOC4xNzIzNzkzMDIy*FPAU*MTc1NTU1NTIxOC4xNzIzNzkzMDIy)
+Johdanto käytön aloittamiseen [Getting Started with Arduino IDE 2](https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2/?_gl=1*10uj7j0*_ga*OTQ5NzEyMTAwLjE3MjM3OTMwMjE.*_ga_NEXN8H46L5*MTcyMzc5MzAyMC4xLjEuMTcyMzc5MzE5MC4wLjAuOTYyMDE3ODA0*_fplc*NndJQzBQSFIzZldCNDNhRHdSbXIlMkZ1Qkw1YVZ0U1lRRFVVUHB0RWVHRXlLc2VYWGVqQVlJOCUyRnF1bzRnJTJGRjdJMlQ2RkJRZ29tJTJGeGc4cklzOEFvSDJmYjRHNXlSJTJCUHpRemx5V0t1QndjZGM2aXZSVjUyQU1NdzllSCUyQmw5MldRJTNEJTNE*_gcl_au*MTc1NTU1NTIxOC4xNzIzNzkzMDIy*FPAU*MTc1NTU1NTIxOC4xNzIzNzkzMDIy).
 
 
 ## Simulaattori
