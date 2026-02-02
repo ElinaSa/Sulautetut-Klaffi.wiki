@@ -1,8 +1,8 @@
 # Welcome to the Sulautetut-Klaffi wiki!
 
-## Kehitysympäristö
-
 Markun harjoitukset löytyvät ItsLearning-sivustolta. 
+
+## Kehitysympäristö
 
 Sovelluskehitystä tehdään **ArduinoIDE**:n avulla. Kehitysympäristön voi ladata [Arduinon kotisivulta](https://www.arduino.cc/en/software/).
 
