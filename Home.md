@@ -17,7 +17,8 @@ Mikrokontrollerin simulointiin on käytössä **Wokwi**, sen voi ladata [Wokwin 
 
 Wokwin sivustolta löytyy valmiita projektipohjia. Esimerkissä ESP32:
 
-<img width="1559" height="701" alt="image" src="https://github.com/user-attachments/assets/a82d2140-ecf8-4d45-86df-0c0d2a5f8aa4" />
+<img width="1559" height="701" alt="image" src="https://github.com/user-attachments/assets/998aeb4f-ad86-4197-b706-3e2ab32ca9c5" />
+
 
 
 
