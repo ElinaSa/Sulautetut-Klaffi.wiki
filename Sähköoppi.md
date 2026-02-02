@@ -10,3 +10,5 @@ Elektroniikkarakentelusta on kerrottu sivustolla [peda.net](https://peda.net/out
 
 Resistorin eri väriset raidat kertovat vastuksen arvon ja toleranssin.
 [laskuri](https://www.digikey.fi/en/resources/conversion-calculators/conversion-calculator-resistor-color-code)
+
+[Vastusvärikoodit](https://fi.pnpmachine.com/news/resistor-color-codes-and-chart-for-3-4-5-an-25001599.html)
