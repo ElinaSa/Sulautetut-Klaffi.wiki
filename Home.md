@@ -9,10 +9,10 @@ Sovelluskehitystä tehdään **ArduinoIDE**:n avulla. Kehitysympäristön voi la
 
 ## Simulaattori
 
-Mikrokontrollerin simulointiin on käytössä **Wokwi** .[Wokwin kotisivu](https://wokwi.com/).
+Mikrokontrollerin simulointiin on käytössä **Wokwi**, sen voi ladata [Wokwin kotisivulta](https://wokwi.com/).
 
 ## Koekytkentä ja piirikaavio
 
-Kytkentöjen mallintamiseen voi käyttää **Fritzing**-sovellusta. [Fritzingin lataus](https://fritzing.org/releases/1-0-6)
+Kytkentöjen mallintamiseen voi käyttää **Fritzing**-sovellusta, sen voi ladata [Fritzingin sivuilta](https://fritzing.org/releases/1-0-6).
 
 
