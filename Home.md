@@ -5,14 +5,26 @@
 Markun harjoitukset löytyvät ItsLearning-sivustolta. 
 
 Sovelluskehitystä tehdään **ArduinoIDE**:n avulla. Kehitysympäristön voi ladata [Arduinon kotisivulta](https://www.arduino.cc/en/software/).
+Tutoriaaleja: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2/?_gl=1*10uj7j0*_ga*OTQ5NzEyMTAwLjE3MjM3OTMwMjE.*_ga_NEXN8H46L5*MTcyMzc5MzAyMC4xLjEuMTcyMzc5MzE5MC4wLjAuOTYyMDE3ODA0*_fplc*NndJQzBQSFIzZldCNDNhRHdSbXIlMkZ1Qkw1YVZ0U1lRRFVVUHB0RWVHRXlLc2VYWGVqQVlJOCUyRnF1bzRnJTJGRjdJMlQ2RkJRZ29tJTJGeGc4cklzOEFvSDJmYjRHNXlSJTJCUHpRemx5V0t1QndjZGM2aXZSVjUyQU1NdzllSCUyQmw5MldRJTNEJTNE*_gcl_au*MTc1NTU1NTIxOC4xNzIzNzkzMDIy*FPAU*MTc1NTU1NTIxOC4xNzIzNzkzMDIy
 
 
 ## Simulaattori
 
 Mikrokontrollerin simulointiin on käytössä **Wokwi**, sen voi ladata [Wokwin kotisivulta](https://wokwi.com/).
 
+
 ## Koekytkentä ja piirikaavio
 
-Kytkentöjen mallintamiseen voi käyttää **Fritzing**-sovellusta, sen voi ladata [Fritzingin sivuilta](https://fritzing.org/releases/1-0-6).
+Kytkentöjen mallintamiseen voi käyttää **Fritzing**-sovellusta. [latauslinkki](https://fritzing.org/release_downloads/354?dlid=khfI2NwLQN4FHv5jAMd-2A)  
+
+Malleja Fritzing-sovellukseen
+
+| Malli | Linkki |
+|---|---|
+Adafruit Standard LCD 16x2 | 
+Adafruit HUZZAH32 ESP32 |
+Adafruit Feather HUZZAH ESP8266 |
+
+
 
 
