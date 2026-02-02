@@ -15,6 +15,11 @@ Johdanto käytön aloittamiseen [Getting Started with Arduino IDE 2](https://doc
 
 Mikrokontrollerin simulointiin on käytössä **Wokwi**, sen voi ladata [Wokwin kotisivulta](https://wokwi.com/).
 
+Wokwin sivustolta löytyy valmiita projektipohjia. Esimerkissä ESP32:
+
+<img width="1559" height="701" alt="image" src="https://github.com/user-attachments/assets/a82d2140-ecf8-4d45-86df-0c0d2a5f8aa4" />
+
+
 
 ## Koekytkentä ja piirikaavio
 
